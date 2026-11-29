@@ -1,0 +1,38 @@
+{
+  "version": "0.1.0",
+  "reviewed": "2026-11-28",
+  "entries": [
+    {
+      "id": "OG-001",
+      "type": "Gene reference",
+      "title": "Lactase / LCT",
+      "path": "genes/lct.html",
+      "stage": "Established biology",
+      "summary": "How human lactase breaks down dietary lactose, and why expression varies."
+    },
+    {
+      "id": "OG-002",
+      "type": "Food fermentation",
+      "title": "Sauerkraut",
+      "path": "recipes/sauerkraut.html",
+      "stage": "Established food process",
+      "summary": "Research-tested cabbage fermentation and the role of lactic acid bacteria."
+    },
+    {
+      "id": "OG-003",
+      "type": "Research frontier",
+      "title": "Cell-free diagnostics",
+      "path": "frontiers/cell-free-diagnostics.html",
+      "stage": "Research review",
+      "summary": "Portable molecular testing without relying on living cells."
+    },
+    {
+      "id": "OG-004",
+      "type": "Research frontier",
+      "title": "Microbiome data commons",
+      "path": "frontiers/microbiome-data.html",
+      "stage": "Open research infrastructure",
+      "summary": "Explore public microbial community datasets before proposing interventions."
+    }
+  ]
+}
